@@ -1,5 +1,5 @@
 ## Question Understanding module
 
-### Setup Guide
+### Setup
 
 ### Documentation
