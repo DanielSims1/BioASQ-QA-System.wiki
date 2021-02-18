@@ -5,7 +5,7 @@ Welcome to the BioASQ-QA-System wiki!
 This wiki is split up into the **setup** and **documentation** sections for each module in the Question Answering System's pipeline.
 
 ### First Time Setup
-- Step-by-Step Guide
+- [Step-by-Step Guide](https://github.com/DanielSims1/BioASQ-QA-System/wiki/First-Time-Setup)
 
 ### System Modules
  - [Question Understanding](https://github.com/DanielSims1/BioASQ-QA-System/wiki/Question-Understanding)
