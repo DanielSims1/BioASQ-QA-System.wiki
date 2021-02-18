@@ -1,5 +1,5 @@
 ## Information Retrieval module
 
-### Setup Guide
+### Setup
 
 ### Documentation
