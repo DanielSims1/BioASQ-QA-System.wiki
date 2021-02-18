@@ -3,7 +3,7 @@
 ### Setup
 1. Download [pre-trained model](https://drive.google.com/drive/u/1/folders/1iv7ZXuLAPZGFGsxlgIm2Zi8NBEsvvliq) for question type classification:
 
-2. Change path in lines:
+2. Change path in lines to the downloaded model, and supplied input.csv and qp_demo.xml files:
 
 > test_data_path = '/content/gdrive/My Drive/Colab Notebooks/BioASQ/input.csv'
 
