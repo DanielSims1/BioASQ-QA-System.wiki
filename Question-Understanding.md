@@ -1,19 +1,8 @@
 ## Question Understanding module
 
 ### Setup
-1. Download [pre-trained model](https://drive.google.com/drive/u/1/folders/1iv7ZXuLAPZGFGsxlgIm2Zi8NBEsvvliq) for question type classification:
-
-2. Change path in lines to the downloaded model, and supplied input.csv and qp_demo.xml files:
-
-> test_data_path = '/content/gdrive/My Drive/Colab Notebooks/BioASQ/input.csv'
-
-> model = BertForSequenceClassification.from_pretrained('/content/gdrive/My Drive/Colab Notebooks/BioASQ/Model/model 1/', cache_dir=None)
-
-> tree.write('gdrive/My Drive/Colab Notebooks/BioASQ/qp_demo.xml', pretty_print=True)
-
-3. Run:
-Run python code in Demo_Question_Processing.ipynb, it uses 'input.csv' as input, and gives output 'qp_demo.xml' 
-
+1. Clone the BioASQ-QA system repo if you haven't already
+2. Download [pre-trained model](https://drive.google.com/drive/u/1/folders/1iv7ZXuLAPZGFGsxlgIm2Zi8NBEsvvliq) and place the contents within the `bioasq_question_processing/model` path
 
 ***
 
