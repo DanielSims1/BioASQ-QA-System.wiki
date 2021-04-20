@@ -69,7 +69,7 @@ $ pip install -r requirements.txt
 ```
 
 ### 9) Run `qa_system.py`
-This will run the system and do any remaining first-time setup such as grabbing the model/index used by the system.
+This will run the system and do any remaining first-time setup such as downloading the model/index used by the system.
 ```
 $ python qa_system.py
 ```
