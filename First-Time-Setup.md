@@ -11,7 +11,7 @@ $ cd BioASQ-QA-System/
 ### 3) Install `pyenv` for Python version management
   >Installation instructions from [pyenv repository](https://github.com/pyenv/pyenv-installer)
   
-  #### 3a) Install: 
+  #### 3a) Installing  `pyenv`: 
   ```
   $ curl https://pyenv.run | bash
   ```
