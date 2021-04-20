@@ -1,1 +1,1 @@
-### [Table of Contents](https://github.com/DanielSims1/BioASQ-QA-System/wiki/Home)
+### [Table of Contents](https://github.com/DanielSims1/BioASQ-QA-System/wiki/Table-of-Contents)
