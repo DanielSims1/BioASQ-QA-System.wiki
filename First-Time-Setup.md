@@ -33,9 +33,9 @@ $ cd BioASQ-QA-System/
   ```
   $ exec $SHELL
   ```
-  
+  >Note: Having pyenv added to your ~./bashrc ensures that you have access to pyenv after you close the current terminal instance/restart the shell
 
-  ### 4) Install python 3.7.9 with pyenv
+  ### 4) Install python 3.7.9 utilizing pyenv
   ```
   $ pyenv install 3.7.9
   ```
