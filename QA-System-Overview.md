@@ -6,5 +6,6 @@ The system is able to be run in both live, and batch question answering mode. In
 In addition to the 3 main NLP modules, there are methods for performing analysis on the system, found in `analysis.py`
 
 ## `qa_system.py`
-
+- In this python file, we ensure that the system has access to all necessary files before we initiate the question answering process. If either the index or BioBERT model is missing, we retrieve them utilizing `setup.py`. 
 ## `analysis.py`
+
