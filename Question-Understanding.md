@@ -47,6 +47,6 @@ When the question understanding module is run under batch mode, all data generat
   - df :  Numpy dataframe containing original questions and generated concepts
   - nlp : BioBERT model
 
-- `send_qu_data(df,nlp)` : Handles writing of question,concepts,query and question type to xml file for use in batch question answering pipeline
+- `xml_tree(df,nlp)` : Handles writing of question,concepts,query and question type to xml file for use in batch question answering pipeline
   - df :  Numpy dataframe containing original questions and generated concepts
   - nlp : BioBERT model
