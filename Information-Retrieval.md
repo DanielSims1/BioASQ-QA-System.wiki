@@ -12,15 +12,15 @@ After receiving the relevant parameters, the Information Retrieval module utiliz
 ### Technical Documentation
 
  - `search(indexer, parser, query, max_results = 5, batch_mode=False)`: Searches the PubMed Index for relevant articles matching our query.
-   - **indexer**: The whoosh indexer for our PubMed database
-   - **parser**: The whoosh Query Parser whose schema is defined in `qa_system.py` and passed in
-   - **query**: The query used to search our PubMed database index
+   - **indexer**: the whoosh indexer for our PubMed database
+   - **parser**: the whoosh Query Parser whose schema is defined in `qa_system.py` and passed in
+   - **query**: the query used to search our PubMed database index
    - **max_results**: maximum number of PubMed articles we should return for a given query
-   - **batch_mode**: Whether or not we are in batch mode
+   - **batch_mode**: whether or not we are in batch mode
 
  - `batch_search(input_file, output_file, indexer, parser, write_buffer_size=500)`: Searches the PubMed Index for relevant articles matching our queries and writes the results in batches to an xml file.
-   - **input_file**: The input xml file containing each question's generated query for our PubMed database index
-   - **output_file**: The new xml file where we append each query's results to their respective xml tag from the input_file
-   - **indexer**: The whoosh indexer for our PubMed database
-   - **parser**: The whoosh Query Parser whose schema is defined in `qa_system.py` and passed in
-   - **write_buffer_size**: The number of queries we handle before saving our results to the output_file
+   - **input_file**: the input xml file containing each question's generated query for our PubMed database index
+   - **output_file**: the new xml file where we append each query's results to their respective xml tag from the input_file
+   - **indexer**: the whoosh indexer for our PubMed database
+   - **parser**: the whoosh query parser whose schema is defined in `qa_system.py` and passed in
+   - **write_buffer_size**: the number of queries we handle before saving our results to the output_file
