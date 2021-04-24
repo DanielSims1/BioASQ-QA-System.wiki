@@ -18,7 +18,8 @@ After the selected module(s) finish execution, the system will again prompt the 
 The user will be asked to input the question they want the system to answer, then the system will log intermediary generated data frames as each module in the pipeline completes its iteration. For example, the question understanding module will output an xml representation of the predicted question type, concepts, and query, the information retrieval module will output the title, abstract, and tags of the retrieved PubMed articles, and the question answering module will output the answer to the user's original question, as well as the system's confidence in the validity of the predicted answer.
 
 ### `question_understanding.py`
-
+This module is designed to receive either a single question or csv file full of indexed questions which it will pass through the BioBERT model with the goal of predicting the question(s) `type`, relevant `concepts`, and a `query` generated from those relevant concepts.
+> A more in-depth explanation of this module can be found [here](https://github.com/DanielSims1/BioASQ-QA-System/wiki/Question-Understanding)
 ### `information_retrieval.py`
 
 ### `question_answering.py`
