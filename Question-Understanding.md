@@ -37,7 +37,7 @@ When the question understanding module is run under batch mode, all data generat
   - **model**: BioBERT language representation model
   - **data**: data which is going to be passed into the BioBERT model
 
-- `ask_and_receive(df, device, tokenizer, model, nlp , batch_mode = False)` : Generates type/relevant concepts from a user-defined question or batch of questions. If we are in batch mode, we write this data to an xml file, otherwise we pass the question type and relevant concepts back to `qa_system.py`
+- `ask_and_receive(df, device, tokenizer, model, nlp , batch_mode = False)` : generates type/relevant concepts from a user-defined question or batch of questions. If we are in batch mode, we write this data to an xml file, otherwise we pass the question type and relevant concepts back to `qa_system.py`
   - **df**: numpy dataframe containing original questions
   - **device**: specifies whether we are using NVIDEA gpu cuda cores, or CPU cores
   - **tokenizer**: BERT tokenizer for tokenizing questions
@@ -45,10 +45,10 @@ When the question understanding module is run under batch mode, all data generat
   - **nlp**: BioBERT model with classifier for generating concepts
   - **batch_mode**: whether or not we are running in batch mode
 
-- `send_qu_data(df,nlp)` : Handles formatting of question,concepts,query and question type for use in live question answering pipeline
+- `send_qu_data(df,nlp)` : handles formatting of question,concepts,query and question type for use in live question answering pipeline
   - **df**:  numpy dataframe containing original questions and generated concepts
   - **nlp**: BioBERT model
 
-- `xml_tree(df,nlp)` : Handles writing of question,concepts,query and question type to xml file for use in batch question answering pipeline
+- `xml_tree(df,nlp)` : handles writing of question,concepts,query and question type to xml file for use in batch question answering pipeline
   - **df**:  numpy dataframe containing original questions and generated concepts
   - **nlp**: BioBERT model
