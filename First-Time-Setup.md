@@ -75,3 +75,8 @@ $ python qa_system.py
 ```
 
 > Note you can deactivate the python virtual environment after using the system by simply typing `deactivate`
+
+
+---
+## Next Steps
+For an overview of the system check out [this wiki page](https://github.com/DanielSims1/BioASQ-QA-System/wiki/System-Overview)
