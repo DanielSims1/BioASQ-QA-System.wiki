@@ -11,14 +11,14 @@ After receiving the relevant parameters, the Information Retrieval module utiliz
 ---
 ### Technical Documentation
 
- - `search(indexer, parser, query, max_results = 5, batch_mode=False)`: Searches the PubMed Index for relevant articles matching our query.
+ - `search(indexer, parser, query, max_results = 5, batch_mode=False)`: searches the PubMed Index for relevant articles matching our query.
    - **indexer**: the whoosh indexer for our PubMed database
    - **parser**: the whoosh Query Parser whose schema is defined in `qa_system.py` and passed in
    - **query**: the query used to search our PubMed database index
    - **max_results**: maximum number of PubMed articles we should return for a given query
    - **batch_mode**: whether or not we are in batch mode
 
- - `batch_search(input_file, output_file, indexer, parser, write_buffer_size=500)`: Searches the PubMed Index for relevant articles matching our queries and writes the results in batches to an xml file.
+ - `batch_search(input_file, output_file, indexer, parser, write_buffer_size=500)`: searches the PubMed Index for relevant articles matching our queries and writes the results in batches to an xml file.
    - **input_file**: the input xml file containing each question's generated query for our PubMed database index
    - **output_file**: the new xml file where we append each query's results to their respective xml tag from the input_file
    - **indexer**: the whoosh indexer for our PubMed database
