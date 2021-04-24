@@ -5,11 +5,9 @@ The system is able to be run in both live, and batch question answering mode. In
 
 On top of the main NLP modules and the analysis code, this repo also contains a variety of supporting python files that are utilized to make the question answering module work with the BioBERT model created by dmis-lab. These files are listed under `Supporting Files` below.
 
-
 ## Main pipeline files
 ### `qa_system.py`
-- In this python file, we ensure that the system has access to all necessary files before we initiate the question answering process. If either the index or BioBERT model is missing, we retrieve them utilizing `setup.py`. 
-- After ensuring all necessary third party files are present, The user is prompted whether or not they want to run in batch mode.
+In this file, we ensure that the system has access to all necessary files before we initiate the question answering process. If either the index or BioBERT model is missing, we retrieve them utilizing `setup.py`. After ensuring all necessary third party files are present, The user is prompted whether or not they want to run in batch mode. Depending on their choice, the following steps happen:
 #### Batch mode
 The user is prompted to choose which module(s) they want to test. When picking a module, the system will check if the necessary input files from the previous module in the pipeline exists, and if they do, it will execute.
 After the selected module(s) finish execution, the system will again prompt the user to select a module to test, or to quit.
