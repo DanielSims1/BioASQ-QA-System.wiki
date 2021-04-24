@@ -1,5 +1,7 @@
 ## Question Understanding module
-### Overview  of `question_understanding.py`
+This module is designed to receive either a single question or csv file full of indexed questions which it will pass through the BioBERT model with the goal of predicting the question(s) `type`, relevant `concepts`, and a `query` generated from those relevant concepts.
+
+### Overview of `question_understanding.py`
 After a question is passed into the module, it begins generating a series of ID/question pairs with the end goal of running through the [BERT model](https://huggingface.co/transformers/model_doc/bert.html#bertforsequenceclassification) and classifier to determine the question's type and relevant concepts from said question.
 
 After generating the ID/question pairs, there are a series of operations done on this data to properly convert the csv into a format that is appropriate for the BERT model to understand. First we run the data through a tokenizer which breaks apart the question sentences into sub-sentence tokens in the preprocessing step, then feeds these token groups, known as tensors, into the model in batches after shuffling them.
