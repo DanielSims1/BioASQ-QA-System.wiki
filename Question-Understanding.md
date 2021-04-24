@@ -23,32 +23,32 @@ When the question understanding module is run under batch mode, all data generat
 ---
 ### Technical Documentation
 
-- `preprocess(df,tokenizer)`: Maps the original question(s) to tokens utilizing a tokenizer.
-  - **df**: Numpy dataframe containing original questions
+- `preprocess(df,tokenizer)`: maps the original question(s) to tokens utilizing a tokenizer.
+  - **df**: numpy dataframe containing original questions
   - **tokenizer**: BERT tokenizer for tokenizing questions
 
-- `feed_generator(device, encoded_tokens,attention_mask)` : Converts indexed tokens into Torch tensor and dumps tensors into cuda cores or CPU.
+- `feed_generator(device, encoded_tokens,attention_mask)` : converts indexed tokens into Torch tensor and dumps tensors into cuda cores or CPU.
   - **device**: specifies whether we are using NVIDEA gpu cuda cores, or CPU cores
   - **encoded_tokens**: encoded tokens generated in preprocessing function
   - **attention_mask**: attention mask generated in preprocessing function
 
-- `predict(device, model, data)` : Returns a prediction of question type and relevant concepts utilizing BioBERT model and classifier.
+- `predict(device, model, data)` : returns a prediction of question type and relevant concepts utilizing BioBERT model and classifier.
   - **device**: specifies whether we are using NVIDEA gpu cuda cores, or CPU cores
   - **model**: BioBERT language representation model
   - **data**: data which is going to be passed into the BioBERT model
 
 - `ask_and_receive(df, device, tokenizer, model, nlp , batch_mode = False)` : Generates type/relevant concepts from a user-defined question or batch of questions. If we are in batch mode, we write this data to an xml file, otherwise we pass the question type and relevant concepts back to `qa_system.py`
-  - **df**: Numpy dataframe containing original questions
+  - **df**: numpy dataframe containing original questions
   - **device**: specifies whether we are using NVIDEA gpu cuda cores, or CPU cores
   - **tokenizer**: BERT tokenizer for tokenizing questions
   - **model**: BioBERT language representation model
   - **nlp**: BioBERT model with classifier for generating concepts
-  - **batch_mode**: Whether or not we are running in batch mode
+  - **batch_mode**: whether or not we are running in batch mode
 
 - `send_qu_data(df,nlp)` : Handles formatting of question,concepts,query and question type for use in live question answering pipeline
-  - **df**:  Numpy dataframe containing original questions and generated concepts
+  - **df**:  numpy dataframe containing original questions and generated concepts
   - **nlp**: BioBERT model
 
 - `xml_tree(df,nlp)` : Handles writing of question,concepts,query and question type to xml file for use in batch question answering pipeline
-  - **df**:  Numpy dataframe containing original questions and generated concepts
+  - **df**:  numpy dataframe containing original questions and generated concepts
   - **nlp**: BioBERT model
