@@ -1,7 +1,7 @@
 ## Question Answering module
 
 ### Setup
-Pass in the `output.xml` file initially generated in the [Question Processing module](https://github.com/DanielSims1/BioASQ-QA-System/wiki/Question-Processing/) and appended onto by the [Information Retrieval Module](https://github.com/DanielSims1/BioASQ-QA-System/wiki/Information-Retrieval) into the QA module
+Pass in the `output.xml` file initially generated in the [Question Understanding module](https://github.com/DanielSims1/BioASQ-QA-System/wiki/Question-Understanding/) and appended onto by the [Information Retrieval Module](https://github.com/DanielSims1/BioASQ-QA-System/wiki/Information-Retrieval) into the QA module
 
 
 ### Documentation
