@@ -56,6 +56,7 @@ xz-utils tk-dev libffi-dev liblzma-dev python-openssl git
 ## Installing the required dependencies:
 
   ### 6) Create a python virtual environment `.env` for the project
+> You may need to install python3-venv with sudo apt-get install python3-venv
   ```
   $ python3 -m venv .env
   ```
