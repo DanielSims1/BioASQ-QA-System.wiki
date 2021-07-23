@@ -31,7 +31,8 @@ After the output of the Information Retrieval module is passed into the Question
    - **output_dir**: main working directory path 
    - **batch_mode**: whether or not we are in batch mode and should care about generating the necessary directories for batch question processing
 
- - `get_answer(json_data, output_dir, batch_mode = False)` : executes prediction scripts to predict an answer for the question(s) passed into the BioASQ-QA-System.
+ - `get_answer(json_data, output_dir, batch_mode = False)` : executes prediction scripts to predict an answer for the question(s) passed into the BioASQ-QA-System. 
+> Note: list-style questions receive their answers based on the top 3 results of the nbest calculation.
    - **json_data**: JSON data containing original question and top PubMed article abstract
    - **output_dir**: directory the executed answer prediction script should output to
    - **batch_mode**: whether or not we are in batch mode and should change which input files we give the prediction scripts
