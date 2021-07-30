@@ -66,13 +66,13 @@ xz-utils tk-dev libffi-dev liblzma-dev python-openssl git
   ```
 ### 8) Use `pip` to install requirements from `requirements.txt`
 ```
-$ pip install -r requirements.txt
+pip install -r requirements.txt
 ```
 
 ### 9) Run `qa_system.py`
 This will run the system and do any remaining first-time setup such as downloading the model/index used by the system.
 ```
-$ python qa_system.py
+python qa_system.py
 ```
 
 > Note you can deactivate the python virtual environment after using the system by simply typing `deactivate`
