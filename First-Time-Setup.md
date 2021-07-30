@@ -1,10 +1,10 @@
 ### 1) Navigate to the folder you wish to store this project and clone this repository
 ```
-$ git clone https://github.com/DanielSims1/BioASQ-QA-System.git
+git clone https://github.com/DanielSims1/BioASQ-QA-System.git
 ```
 ### 2) Navigate to the cloned repository
 ```
-$ cd BioASQ-QA-System/
+cd BioASQ-QA-System/
 ``` 
 
 ## Ensuring you have the right python version:
@@ -13,31 +13,31 @@ $ cd BioASQ-QA-System/
   
   #### 3a) Installing  `pyenv`: 
   ```
-  $ curl https://pyenv.run | bash
+  curl https://pyenv.run | bash
   ```
   #### 3b) Restart shell so path changes take effect:
   ```
-  $ exec $SHELL
+  exec $SHELL
   ```
   
   ### 3c) Follow the steps to have pyenv automatically by adding to ~/.bashrc
   ```
-  $ echo 'export PATH="~$HOME/.pyenv/bin:$PATH"' >> ~/.bashrc
+  echo 'export PATH="~$HOME/.pyenv/bin:$PATH"' >> ~/.bashrc
   ```
   ```
-  $ echo 'eval "$(pyenv init -)"' >> ~/.bashrc
+  echo 'eval "$(pyenv init -)"' >> ~/.bashrc
   ```
   ```
-  $ echo 'eval "$(pyenv virtualenv-init -)"' >> ~/.bashrc
+  echo 'eval "$(pyenv virtualenv-init -)"' >> ~/.bashrc
   ```
   ```
-  $ exec $SHELL
+  exec $SHELL
   ```
   >Note: Having pyenv added to your ~./bashrc ensures that you have access to pyenv after you close the current terminal instance/restart the shell
 
   ### 4) Install python 3.7.9 utilizing pyenv
   ```
-  $ pyenv install 3.7.9
+  pyenv install 3.7.9
   ```
   
   #### 4a) If this build fails on Ubuntu, run this script then retry step 4)
@@ -50,7 +50,7 @@ xz-utils tk-dev libffi-dev liblzma-dev python-openssl git
 
   ### 5) Set 3.7.9 for local environment
   ```
-  $ pyenv local 3.7.9
+  pyenv local 3.7.9
   ```
 
 ## Installing the required dependencies:
@@ -58,11 +58,11 @@ xz-utils tk-dev libffi-dev liblzma-dev python-openssl git
   ### 6) Create a python virtual environment `.env` for the project
 > You may need to install python3-venv with sudo apt-get install python3-venv
   ```
-  $ python3 -m venv .env
+  python3 -m venv .env
   ```
   ### 7) Activate the `.env` virtual environment
   ```
-  $ source .env/bin/activate
+  source .env/bin/activate
   ```
 ### 8) Use `pip` to install requirements from `requirements.txt`
 ```
