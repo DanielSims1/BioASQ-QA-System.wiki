@@ -73,6 +73,7 @@ pip install -r requirements.txt
 
 ### 9) Run `qa_system.py`
 This will run the system and do any remaining first-time setup such as downloading the model/index used by the system.
+> ⚠️ The first time that you run the system, it can take upwards of 20 minutes to install and verify the PubMed database index, BioBERT model, and supporting files
 ```
 python qa_system.py
 ```
