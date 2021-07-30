@@ -65,6 +65,7 @@ xz-utils tk-dev libffi-dev liblzma-dev python-openssl git
   source .env/bin/activate
   ```
 ### 8) Use `pip` to install requirements from `requirements.txt`
+> Be advised: This can take around 5 minutes
 ```
 pip install -r requirements.txt
 ```
