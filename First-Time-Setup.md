@@ -1,3 +1,4 @@
+> Total Setup Time ~30 minutes
 ### 1) Navigate to the folder you wish to store this project and clone this repository
 ```
 git clone https://github.com/DanielSims1/BioASQ-QA-System.git
